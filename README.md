@@ -28,6 +28,7 @@ The app shows what the plugin detects, its size and license before it downloads 
 - Preview release. It has not been tested for long periods on real devices; accuracy on your camera may differ.
 - Any box or bag counts, not only deliveries: point the camera at the spot where parcels are left, and avoid shelves or rooms full of boxes.
 - Envelopes are not detected.
+- It can also fire on close-up food, laptops and kitchen appliances; use the minimum box size and consecutive frames settings.
 - The model is an Ultralytics YOLO model, licensed under AGPL-3.0.
 
 ## License
