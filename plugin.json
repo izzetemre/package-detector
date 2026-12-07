@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "id": "themachine.packages",
+  "name": "Packages",
+  "version": "0.1.0",
+  "publisher": "TheMachine",
+  "type": "image",
+  "model": {
+    "file": "model.tflite",
+    "sha256": "b2243c554606efcc1c06cc5bffecbc9d69940d72f01a18311dcbe28f219fe3d3",
+    "sizeBytes": 10611640
+  },
+  "input": {
+    "width": 640,
+    "height": 640,
+    "colorOrder": "RGB",
+    "dataType": "uint8"
+  },
+  "output": {
+    "type": "boxes",
+    "boxesTensor": 0,
+    "classesTensor": 1,
+    "scoresTensor": 2,
+    "countTensor": 3
+  },
+  "classes": [
+    "Box",
+    "Bag"
+  ],
+  "recommendedSettings": {
+    "confidenceThreshold": 0.5,
+    "consecutiveFrames": 3,
+    "minBoxRatio": 0.004,
+    "cooldownSeconds": 600
+  },
+  "licenses": {
+    "code": "AGPL-3.0",
+    "weights": "AGPL-3.0",
+    "trainingData": "Not distributed"
+  }
+}
